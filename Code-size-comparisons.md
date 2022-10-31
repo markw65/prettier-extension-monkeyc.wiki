@@ -1,6 +1,6 @@
 Here's a table showing text/data sizes for all the open source projects I've configured for testing purposes.
 
-The projects are [listed here](https://github.com/markw65/monkeyc-optimizer/blob/main/test/projects.js#L9,L302); hopefully the mapping from these names to the projects is reasonably clear.
+The projects are [listed here](https://github.com/markw65/monkeyc-optimizer/blob/main/src/projects.ts#L22-L320); hopefully the mapping from these names to the projects is reasonably clear.
 
 The table headings are
 * garminO0/O2: Text/Data size when built with vanilla Garmin tools, at O0 or O2
